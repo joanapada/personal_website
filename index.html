@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" 
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header id="home">
+        <nav class="navigations">
+            <ul class="menu">
+                <li><a class="a" href="#home">HOME</a></li>
+                <li><a class="a" href="#about">ABOUT ME</a></li>
+                <li><a class="a" href="#project">PROJECT</a></li>
+                <li><a class="a" href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="image-wrapper">
+        <img src="images/self.jpg" alt="profile photo">
+        <h1 style="color: white; font-size: 25px;">JOANA S. PADA</h1>
+    </div>
+
+    <div class="contact-info">
+        <a href="https://facebook.com/joanamarie.pada.1" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://instagram.com/itme_joana23" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@marieya" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+    </div>
+
+    <section>
+        <div class="container">
+            <h1>Welcome!</h1>
+            <p>Thank you for visiting my website. I’m happy to have you here!</p>
+            <p>Feel free to look around and explore the content.</p>        
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-container">
+
+            <h1>About Me</h1>
+            <p>Hello! I’m <strong>Joana Marie Pada</strong>, a student passionate about learning, creativity, and exploring new ideas. 
+            I enjoy turning concepts into meaningful projects and discovering how things work.</p>
+
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li><i class="fa-solid fa-paintbrush"></i> Simple Designing</li>
+                <li><i class="fa-solid fa-bolt"></i> Basic Circuits in Tinkercad (XOR, AND, OR)</li>
+                <li><i class="fa-solid fa-people-group"></i> Teamwork & Communication</li>
+            </ul>
+
+            <h2>Interests</h2>
+            <p>I enjoy exploring technology, web design, and creating interactive school projects.  
+            Learning new skills motivates me to make creative and practical solutions.</p>
+
+            <h2>Background</h2>
+            <div class="background-box">
+                <p><i class="fa-solid fa-location-dot"></i> <strong>Address:</strong> Calunasan, Calape, Bohol</p>
+                <p><i class="fa-solid fa-school"></i> <strong>School:</strong> Bohol Island State University – Balilihan Campus</p>
+                <p><i class="fa-solid fa-user"></i> <strong>Age:</strong> 21 years old</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="project" style="color:#ffd35c">
+        <div class="project-container">
+
+            <h1>My Projects</h1>
+
+            <div class="project-list">
+
+                <div class="project-card">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h3>Tinkercad Logic Gates</h3>
+                    <p>Created simple digital circuits in Tinkercad such as XOR, AND, and OR gates.</p>
+
+                    <div class="project-image">
+                        <img src="images/tinkercad.jpg" alt="Tinkercad Logic Gates">
+                    </div>
+
+                    <button class="view-btn" onclick="openModal('images/tinkercad.jpg')">VIEW</button>
+                </div>
+
+                <div class="project-card">
+                    <i class="fa-solid fa-heart"></i>
+                    <h3>Wedding Card Design</h3>
+                    <p>A simple and elegant wedding invitation card design using HTML & CSS.</p>
+
+                    <div class="project-image">
+                        <img src="images/wedding card.png" alt="Wedding Card Design">
+                    </div>
+
+                    <button class="view-btn" onclick="openModal('images/wedding card.png')">VIEW</button>
+                </div>
+
+                <div class="project-card">
+                    <i class="fa-solid fa-pencil"></i>
+                    <h3>Creative Poster Design</h3>
+                    <p>Made simple digital posters using alignment, color harmony, and typography.</p>
+
+                    <div class="project-image">
+                        <img src="images/quote_design.png" alt="poster design">
+                    </div>
+
+                    <button class="view-btn" onclick="openModal('images/quote_design.png')">VIEW</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label>Message:</label>
+        <textarea id="message" placeholder="Type your message..."></textarea>
+
+        <button onclick="sendMessage()">Send</button>
+
+        <p id="status"></p>
+    </section>
+
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
